@@ -1,0 +1,28 @@
+
+
+
+{% extends 'base.html' %}
+
+{% block title %}Cadastro - Projeto Social{% endblock %}
+
+{% block content %}
+<h2>Formulário de Cadastro</h2>
+<form method="POST" class="formulario">
+    <label for="nome">Nome:</label><br>
+    <input type="text" id="nome" name="nome" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="interesse">Área de Interesse:</label><br>
+    <input type="text" id="interesse" name="interesse"><br><br>
+
+    <button type="submit">Enviar</button>
+</form>
+
+{% if mensagem %}
+    <p class="mensagem">{{ mensagem }}</p>
+{% endif %}
+{% endblock %}
+
+

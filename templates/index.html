@@ -1,0 +1,25 @@
+
+
+
+{% extends 'base.html' %}
+
+{% block title %}Início - Projeto Social{% endblock %}
+
+{% block content %}
+<div class="destaque">
+    <h2>Um amanhã melhor para muitos,<br>só depende de <span>você!</span></h2>
+</div>
+
+<h2>Cooperativas Participantes</h2>
+<ul class="cooperativas">
+    {% for coop in cooperativas %}
+        <li>
+            <strong>{{ coop.nome }}</strong><br>
+            <span>{{ coop.foco }} - {{ coop.local }}</span><br>
+            <em>Contato: {{ coop.contato }}</em>
+        </li>
+    {% endfor %}
+</ul>
+{% endblock %}
+
+

@@ -23,7 +23,7 @@ def cadastro():
         interesse = request.form.get('interesse')
 
         if nome and email:
-            mensagem = f"Obrigado, {nome}! Seu cadastro foi recebido com sucesso. Aguarde o retorno de um dos nossos colaboradores!"
+            mensagem = f"Obrigado, {nome}! Seu cadastro foi recebido com sucesso. Aguarde o retorno de nossos colaboradores!"
         else:
             mensagem = "Por favor, preencha todos os campos obrigatórios."
 
